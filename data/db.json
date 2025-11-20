@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "1st",
+      "datetime": "July 01, 2021 11:17:36 AM",
+      "body": "Hilipati hippaa jonkun postauksen pitää olla yli 25 merkkiä pitkä"
+    },
+    {
+      "id": "2",
+      "title": "2nd",
+      "datetime": "July 01, 2021 11:17:36 AM",
+      "body": "Hilipati hippaa"
+    },
+    {
+      "id": "3",
+      "title": "3rd",
+      "datetime": "July 01, 2021 11:17:36 AM",
+      "body": "Hilipati hippaa"
+    },
+    {
+      "id": "4",
+      "title": "4th",
+      "datetime": "November 19, 2025 9:58:30 PM",
+      "body": "Hilipati hippaa testataan toimiiko editointi ja toimiihan se vieläkö tämä toimii kuikahan päin prinkkalaa tämäkin editointi menee?"
+    }
+  ]
+}
